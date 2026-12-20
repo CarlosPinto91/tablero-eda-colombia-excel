@@ -2,7 +2,7 @@
 
 Construye un tablero interactivo de **enfermedad diarreica aguda (EDA)** con un solo mensaje. El ejercicio usa las semanas epidemiológicas 1 a 26 de 2026 y cinco años de referencia.
 
-**[Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel/releases/download/v1.0.0/Practica_EDA.xlsx)** · [Abrir la versión resuelta](https://github.com/CarlosPinto91/tablero-eda-colombia-excel/releases/download/v1.0.0/EDA_Copilot.xlsx) · [Ver el tutorial de 50 segundos](https://github.com/CarlosPinto91/tablero-eda-colombia-excel/releases/download/v1.0.0/EDA_Copilot_continuo.mp4)
+**[Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx)** · [Abrir la versión resuelta](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot.xlsx) · [Ver el tutorial de 50 segundos](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot_continuo.mp4)
 
 > [!NOTE]
 > Todos los recuentos son simulados. La cartografía representa los 32 departamentos de Colombia y Bogotá D. C. Los resultados se prepararon para practicar con Excel.
@@ -20,7 +20,7 @@ Construye un tablero interactivo de **enfermedad diarreica aguda (EDA)** con un 
 Con Casos y Mapa, crea un tablero interactivo de EDA 2026 en una pantalla de 900 px de alto fijo, sin desplazamiento. Incluye canal endémico de Bortman con bandas, mapa departamental, pirámide por edad y sexo y cuadrícula semanal de alertas con botones para alternar Departamento y Edad. Filtra por departamento, edad y semana. Muestra casos, límite y semanas consecutivas en alerta. Interpreta la señal según los filtros. Inicia en la semana 26.
 ```
 
-El ejemplo resuelto se generó con este mensaje. La disposición puede variar en otra ejecución. Si tu cuenta no muestra el complemento, puedes consultar la [captura del tablero](docs/tablero.jpg) o el [video](https://github.com/CarlosPinto91/tablero-eda-colombia-excel/releases/tag/v1.0.0).
+El ejemplo resuelto se generó con este mensaje. La disposición puede variar en otra ejecución. Si tu cuenta no muestra el complemento, puedes consultar la [captura del tablero](docs/tablero.jpg) o el [video](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/tag/v1.0.0).
 
 ## Comprueba el resultado
 
@@ -46,7 +46,7 @@ En el último filtro, la pirámide muestra **42 niños y 36 niñas** en el grupo
 | [Diccionario y método de cálculo](datos/README.md) | Entender las columnas, la unión territorial y el canal endémico. |
 | [Comprobación de los datos](scripts/verificar.py) | Contrastar ambos libros con los CSV y reproducir las cifras de control. |
 
-La [versión 1.0](https://github.com/CarlosPinto91/tablero-eda-colombia-excel/releases/tag/v1.0.0) reúne los libros y el video. Para comprobar los archivos localmente, ejecuta `python scripts/verificar.py` desde la carpeta del proyecto con Python 3.10 o posterior. Solo utiliza la biblioteca estándar.
+La [versión 1.0](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/tag/v1.0.0) reúne los libros y el video. Para comprobar los archivos localmente, ejecuta `python scripts/verificar.py` desde la carpeta del proyecto con Python 3.10 o posterior. Solo utiliza la biblioteca estándar.
 
 ## Cartografía y créditos
 
