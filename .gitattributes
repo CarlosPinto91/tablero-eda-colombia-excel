@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.xlsx binary
+*.jpg binary
+*.csv text eol=lf
+*.topojson -text -diff

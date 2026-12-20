@@ -1,0 +1,18 @@
+# Archivos locales de Excel
+~$*
+*.tmp
+*.xlk
+
+# Herramientas locales
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Las grabaciones se distribuyen en las versiones de GitHub
+*.mp4
+*.avi
+*.mov
+*.wav
