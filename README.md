@@ -2,12 +2,14 @@
 
 Construye un tablero interactivo de **enfermedad diarreica aguda (EDA)** con un solo mensaje. El ejercicio usa las semanas epidemiológicas 1 a 26 de 2026 y cinco años de referencia.
 
-**[Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx)** · [Abrir la versión resuelta](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot.xlsx) · [Ver el tutorial de 50 segundos](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot_continuo.mp4)
+**[Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx)** · [Abrir la versión resuelta](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot.xlsx)
 
 > [!NOTE]
 > Todos los recuentos son simulados. La cartografía representa los 32 departamentos de Colombia y Bogotá D. C. Los resultados se prepararon para practicar con Excel.
 
-![Tablero nacional de EDA en Excel. A la izquierda se ven el canal endémico y la pirámide, en el centro el mapa y a la derecha la cuadrícula semanal.](docs/tablero.jpg)
+## Tutorial de 50 segundos
+
+https://github.com/user-attachments/assets/0bca3438-87d2-4aac-84ae-ea67d09543d9
 
 ## Reproduce el ejercicio
 
@@ -20,7 +22,7 @@ Construye un tablero interactivo de **enfermedad diarreica aguda (EDA)** con un 
 Con Casos y Mapa, crea un tablero interactivo de EDA 2026 en una pantalla de 900 px de alto fijo, sin desplazamiento. Incluye canal endémico de Bortman con bandas, mapa departamental, pirámide por edad y sexo y cuadrícula semanal de alertas con botones para alternar Departamento y Edad. Filtra por departamento, edad y semana. Muestra casos, límite y semanas consecutivas en alerta. Interpreta la señal según los filtros. Inicia en la semana 26.
 ```
 
-El ejemplo resuelto se generó con este mensaje. La disposición puede variar en otra ejecución. Si tu cuenta no muestra el complemento, puedes consultar la [captura del tablero](docs/tablero.jpg) o el [video](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/tag/v1.0.0).
+El ejemplo resuelto se generó con este mensaje. La disposición puede variar en otra ejecución. Si en tu cuenta no aparece el complemento, puedes [ver el tutorial](#tutorial-de-50-segundos) para seguir el ejercicio.
 
 ## Comprueba el resultado
 
